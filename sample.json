@@ -1,0 +1,29 @@
+[
+  {
+    "html_url": "https://github.com/example/csv-tools/issues/12",
+    "title": "Preserve leading zeroes when exporting ZIP codes",
+    "labels": [{"name": "Bounty $125"}],
+    "comments": 1,
+    "state": "open",
+    "updated_at": "2026-01-03T10:00:00Z"
+  },
+  {
+    "html_url": "https://github.com/example/workbench/issues/38",
+    "title": "Fix the timezone in the weekly report",
+    "body": "Reward: 85 USD",
+    "comments": 3,
+    "state": "open",
+    "updated_at": "2026-01-02T10:00:00Z"
+  },
+  {
+    "html_url": "https://github.com/example/csv-tools/issues/3",
+    "title": "[$50] Correct a tooltip",
+    "state": "open"
+  },
+  {
+    "html_url": "https://github.com/example/workbench/issues/9",
+    "title": "[$250] Add a search filter",
+    "assignees": [{"login": "example"}],
+    "state": "open"
+  }
+]
